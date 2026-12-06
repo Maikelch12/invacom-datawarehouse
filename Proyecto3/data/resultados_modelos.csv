@@ -1,0 +1,4 @@
+,Accuracy,Precision,Recall,F1,ROC AUC
+Línea base,0.735,0.0,0.0,0.0,0.5
+Regresión Logística,0.798,0.582,0.85,0.691,0.874
+Random Forest,0.807,0.594,0.856,0.701,0.885
