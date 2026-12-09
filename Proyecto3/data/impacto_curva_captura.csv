@@ -1,0 +1,6 @@
+% de denuncias revisadas,% de violentos encontrados (con modelo),% de violentos encontrados (sin modelo),Veces mejor que sin modelo (lift)
+10%,0.297,0.1,3.0
+20%,0.541,0.2,2.7
+30%,0.75,0.3,2.5
+40%,0.874,0.4,2.2
+50%,0.934,0.5,1.9
