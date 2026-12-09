@@ -1,0 +1,5 @@
+,Accuracy,Precision,Recall,F1,ROC AUC
+Reg. Logística (Paso 3),0.798,0.582,0.85,0.691,0.874
+Reg. Logística (ajustada),0.798,0.582,0.85,0.691,0.874
+Random Forest (Paso 3),0.807,0.594,0.856,0.701,0.885
+Random Forest (ajustado),0.811,0.6,0.851,0.704,0.888
